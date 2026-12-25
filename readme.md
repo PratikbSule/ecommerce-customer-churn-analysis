@@ -51,9 +51,11 @@ Ecommerce-Customer-Churn-Analysis/
 ## Dashboard Preview (Power BI)
 
 ### 1. Executive Overview
+High-level KPIs (5,630 customers, 16.84% churn, $152.0K lost cashback) and churn breakdowns across tenure, category, complaints, and payment modes with interactive slicers.
 ![Executive Overview](Images/08_powerbi_executive_overview.png)
 
 ### 2. Active Customer Risk & Retention Action List
+Prioritized table of active customers to contact alongside 1,826 high-risk users, $846K cashback at risk, and concrete retention actions.
 ![Retention Action List](Images/09_powerbi_retention_action_list.png)
 
 ---
@@ -61,24 +63,31 @@ Ecommerce-Customer-Churn-Analysis/
 ## Exploratory Data Analysis (EDA) Visualizations
 
 ### Churn Distribution
+Shows the overall class split between retained customers (0) and churned customers (1) at a 16.84% baseline churn rate.
 ![Churn Distribution](Images/01_churn_distribution.png)
 
 ### Churn by Tenure
+Compares tenure distributions, showing churned users exit much earlier (median 1.0 month) than retained users (median 10.0 months).
 ![Tenure by Churn](Images/02_tenure_by_churn.png)
 
 ### Churn by Complaint Status
+Highlights that customers who logged a complaint churn at 31.67%—nearly 3x the rate of those without complaints (10.93%).
 ![Churn by Complain](Images/03_churn_by_complain.png)
 
 ### Churn by Order Category
+Ranks churn across product lines, with Mobile Phone (27.40%) and Fashion (15.50%) leading over Grocery (4.88%).
 ![Churn by Order Category](Images/04_churn_by_order_category.png)
 
 ### Churn by Payment Mode
+Shows Cash on Delivery (24.90%) and E-wallet (22.80%) carry noticeably higher churn than Credit Card (14.21%).
 ![Churn by Payment Mode](Images/05_churn_by_payment_mode.png)
 
 ### Churn by Marital Status
+Compares churn across marital segments, with Single customers (26.73%) more than double the rate of Married customers (11.52%).
 ![Churn by Marital Status](Images/06_churn_by_marital_status.png)
 
 ### Feature Correlation Heatmap
+Maps linear relationships across numerical features, highlighting negative churn correlation with Tenure (-0.34) and positive correlation with Complain (0.25).
 ![Correlation Heatmap](Images/07_correlation_heatmap.png)
 
 ---
@@ -132,5 +141,3 @@ Built custom DAX measures (`Churn Rate %`, `Cashback Lost`, `High Risk Active Cu
 * **Languages & Libraries:** Python, Pandas, NumPy, Matplotlib, Seaborn
 * **BI & Visualization:** Power BI Desktop, DAX
 * **Tools:** Jupyter Notebook, VS Code, Git/GitHub
-
----
