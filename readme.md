@@ -6,7 +6,7 @@ An end-to-end data analytics project analyzing **5,630 customer records** to ide
 
 ## Project Overview
 
-Customer churn directly erodes recurring revenue and increases acquisition costs. This project cleans raw e-commerce transaction data, performs exploratory data analysis (EDA) to uncover behavioral and segment-level churn patterns, and delivers an interactive two-page Power BI dashboard designed for both executives and retention teams.
+Customer churn directly erodes recurring revenue and increases acquisition costs. This project cleans raw e-commerce customer data, performs exploratory data analysis (EDA) to uncover behavioral and segment-level churn patterns, and delivers an interactive two-page Power BI dashboard designed for both executives and retention teams.
 
 ### Key Business Metrics
 | Metric | Value |
@@ -98,7 +98,7 @@ Ecommerce-Customer-Churn-Analysis/
 * Extracted the raw `E Comm` dataset (**5,630 rows, 20 columns**) from `E Commerce Raw.xlsx`.
 * Verified `CustomerID` uniqueness with zero duplicate records.
 * Standardized duplicate category labels: `Phone` / `Mobile` → `Mobile Phone`, `CC` → `Credit Card`, `COD` → `Cash on Delivery`.
-* Imputed ~5% missing values across 7 numerical columns using leak-free global medians.
+* Imputed ~5% missing values across 7 numerical columns using global medians.
 * Exported the cleaned dataset to `Data/E_Commerce_Customer_Churn_Cleaned.csv`.
 
 ### 2. Exploratory Data Analysis (`Notebooks/02_eda_and_visualization.ipynb`)
@@ -117,7 +117,7 @@ Built custom DAX measures (`Churn Rate %`, `Cashback Lost`, `High Risk Active Cu
 
 1. **90-Day Onboarding Program:** Trigger automated check-ins and milestone cashback incentives during months 0–3 to reduce the **41.86%** early-tenure churn spike.
 2. **24-Hour Complaint Escalation:** Route any logged complaint (**31.67%** churn risk) to priority support callbacks and service recovery credits.
-3. **Prepaid & Card Conversion Offers:** Provide targeted card/UPI cashback discounts to **Mobile Phone** and **Cash on Delivery** shoppers to lower friction and order cancellations.
+3. **Prepaid & Card Conversion Offers:** Test targeted card/UPI cashback discounts for **Mobile Phone** and **Cash on Delivery** shoppers and measure whether churn falls.
 
 ---
 
